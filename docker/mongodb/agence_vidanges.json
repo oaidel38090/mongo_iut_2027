@@ -1,0 +1,72 @@
+[
+    {
+        "_id": 1,
+        "date": "2023-01-15",
+        "nature": "Vidange classique",
+        "kilometrage": 40000,
+        "vehicule_id": 1
+    },
+    {
+        "_id": 2,
+        "date": "2023-02-10",
+        "nature": "Vidange semi-synth\u00e9tique",
+        "kilometrage": 28000,
+        "vehicule_id": 2
+    },
+    {
+        "_id": 3,
+        "date": "2023-03-05",
+        "nature": "Vidange compl\u00e8te",
+        "kilometrage": 55000,
+        "vehicule_id": 3
+    },
+    {
+        "_id": 4,
+        "date": "2023-04-12",
+        "nature": "Vidange classique",
+        "kilometrage": 75000,
+        "vehicule_id": 4
+    },
+    {
+        "_id": 5,
+        "date": "2023-05-20",
+        "nature": "Vidange synth\u00e9tique",
+        "kilometrage": 18000,
+        "vehicule_id": 5
+    },
+    {
+        "_id": 6,
+        "date": "2023-06-18",
+        "nature": "Vidange classique",
+        "kilometrage": 50000,
+        "vehicule_id": 6
+    },
+    {
+        "_id": 7,
+        "date": "2023-07-15",
+        "nature": "Vidange semi-synth\u00e9tique",
+        "kilometrage": 65000,
+        "vehicule_id": 7
+    },
+    {
+        "_id": 8,
+        "date": "2023-08-10",
+        "nature": "Vidange compl\u00e8te",
+        "kilometrage": 85000,
+        "vehicule_id": 8
+    },
+    {
+        "_id": 9,
+        "date": "2023-09-05",
+        "nature": "Vidange classique",
+        "kilometrage": 20000,
+        "vehicule_id": 9
+    },
+    {
+        "_id": 10,
+        "date": "2023-10-01",
+        "nature": "Vidange synth\u00e9tique",
+        "kilometrage": 10000,
+        "vehicule_id": 10
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "_id": 1,
+        "vehicule_id": 1,
+        "client_id": 1,
+        "date_debut": "2023-01-01",
+        "date_fin": "2023-01-15",
+        "kilometrage_debut": 40000,
+        "kilometrage_fin": 45000
+    },
+    {
+        "_id": 2,
+        "vehicule_id": 2,
+        "client_id": 2,
+        "date_debut": "2023-02-01",
+        "date_fin": "2023-02-20",
+        "kilometrage_debut": 28000,
+        "kilometrage_fin": 30000
+    },
+    {
+        "_id": 3,
+        "vehicule_id": 3,
+        "client_id": 3,
+        "date_debut": "2023-03-01",
+        "date_fin": "2023-03-15",
+        "kilometrage_debut": 55000,
+        "kilometrage_fin": 60000
+    },
+    {
+        "_id": 4,
+        "vehicule_id": 4,
+        "client_id": 4,
+        "date_debut": "2023-04-01",
+        "date_fin": "2023-04-25",
+        "kilometrage_debut": 75000,
+        "kilometrage_fin": 80000
+    },
+    {
+        "_id": 5,
+        "vehicule_id": 5,
+        "client_id": 5,
+        "date_debut": "2023-05-01",
+        "date_fin": "2023-05-20",
+        "kilometrage_debut": 18000,
+        "kilometrage_fin": 20000
+    },
+    {
+        "_id": 6,
+        "vehicule_id": 6,
+        "client_id": 6,
+        "date_debut": "2023-06-01",
+        "date_fin": "2023-06-18",
+        "kilometrage_debut": 50000,
+        "kilometrage_fin": 55000
+    },
+    {
+        "_id": 7,
+        "vehicule_id": 7,
+        "client_id": 7,
+        "date_debut": "2023-07-01",
+        "date_fin": "2023-07-15",
+        "kilometrage_debut": 65000,
+        "kilometrage_fin": 70000
+    },
+    {
+        "_id": 8,
+        "vehicule_id": 8,
+        "client_id": 8,
+        "date_debut": "2023-08-01",
+        "date_fin": "2023-08-10",
+        "kilometrage_debut": 85000,
+        "kilometrage_fin": 90000
+    },
+    {
+        "_id": 9,
+        "vehicule_id": 9,
+        "client_id": 9,
+        "date_debut": "2023-09-01",
+        "date_fin": "2023-09-05",
+        "kilometrage_debut": 20000,
+        "kilometrage_fin": 25000
+    },
+    {
+        "_id": 10,
+        "vehicule_id": 10,
+        "client_id": 10,
+        "date_debut": "2023-10-01",
+        "date_fin": "2023-10-15",
+        "kilometrage_debut": 10000,
+        "kilometrage_fin": 15000
+    }
+]

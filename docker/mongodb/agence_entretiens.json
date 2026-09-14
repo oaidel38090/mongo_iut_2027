@@ -1,0 +1,72 @@
+[
+    {
+        "_id": 1,
+        "date": "2023-01-20",
+        "nature": "R\u00e9vision g\u00e9n\u00e9rale",
+        "kilometrage": 40500,
+        "vehicule_id": 1
+    },
+    {
+        "_id": 2,
+        "date": "2023-02-15",
+        "nature": "Changement des filtres",
+        "kilometrage": 28500,
+        "vehicule_id": 2
+    },
+    {
+        "_id": 3,
+        "date": "2023-03-10",
+        "nature": "Contr\u00f4le technique",
+        "kilometrage": 55500,
+        "vehicule_id": 3
+    },
+    {
+        "_id": 4,
+        "date": "2023-04-05",
+        "nature": "R\u00e9vision g\u00e9n\u00e9rale",
+        "kilometrage": 75500,
+        "vehicule_id": 4
+    },
+    {
+        "_id": 5,
+        "date": "2023-05-30",
+        "nature": "Changement des filtres",
+        "kilometrage": 18500,
+        "vehicule_id": 5
+    },
+    {
+        "_id": 6,
+        "date": "2023-06-25",
+        "nature": "Contr\u00f4le technique",
+        "kilometrage": 50500,
+        "vehicule_id": 6
+    },
+    {
+        "_id": 7,
+        "date": "2023-07-18",
+        "nature": "R\u00e9vision g\u00e9n\u00e9rale",
+        "kilometrage": 65500,
+        "vehicule_id": 7
+    },
+    {
+        "_id": 8,
+        "date": "2023-08-12",
+        "nature": "Changement des filtres",
+        "kilometrage": 85500,
+        "vehicule_id": 8
+    },
+    {
+        "_id": 9,
+        "date": "2023-09-08",
+        "nature": "Contr\u00f4le technique",
+        "kilometrage": 20500,
+        "vehicule_id": 9
+    },
+    {
+        "_id": 10,
+        "date": "2023-10-05",
+        "nature": "R\u00e9vision g\u00e9n\u00e9rale",
+        "kilometrage": 10500,
+        "vehicule_id": 10
+    }
+]

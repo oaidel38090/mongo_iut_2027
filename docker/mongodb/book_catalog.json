@@ -1,0 +1,169 @@
+[{
+        "_id": 333,
+        "docType": "user",
+        "email": "charlie@example.com",
+        "name": "Charlie",
+        "recent_reviews": [
+            33
+        ],
+        "relatedTo": 1500,
+        "user_id": 333
+    },
+    {
+        "_id": 222,
+        "docType": "user",
+        "email": "bob@example.com",
+        "name": "Bob",
+        "recent_reviews": [
+            22
+        ],
+        "relatedTo": 
+            500
+        ,
+        "user_id": 222
+    },
+    {
+        "_id": 111,
+        "docType": "user",
+        "email": "alice@example.com",
+        "name": "Alice",
+        "recent_reviews": [
+            11
+        ],
+        "relatedTo": 
+            2500
+        ,
+        "user_id": 111
+    },
+    {
+        "_id": 66,
+        "docType": "review",
+        "rating": 3,
+        "relatedTo": 
+            2500
+        ,
+        "review_id": 66,
+        "text": "That's ok!",
+        "user_id": 222
+    },
+    {
+        "_id": 55,
+        "docType": "review",
+        "rating": 0,
+        "relatedTo": 
+            1500
+        ,
+        "review_id": 55,
+        "text": "It's a bullshit !",
+        "user_id": 111
+    },
+    {
+        "_id": 44,
+        "docType": "review",
+        "rating": 5,
+        "relatedTo": 
+            1500
+        ,
+        "review_id": 44,
+        "text": "This book was insanely great.",
+        "user_id": 222
+    },
+    {
+        "_id": 33,
+        "docType": "review",
+        "rating": 5,
+        "relatedTo": 
+            1500
+        ,
+        "review_id": 33,
+        "text": "This book was insanely great.",
+        "user_id": 333
+    },
+    {
+        "_id": 22,
+        "docType": "review",
+        "rating": 1,
+        "relatedTo": 
+            500
+        ,
+        "review_id": 22,
+        "text": "This book was good.",
+        "user_id": 222
+    },
+    {
+        "_id": 11,
+        "docType": "review",
+        "rating": 3,
+        "relatedTo": 
+            2500
+        ,
+        "review_id": 11,
+        "text": "This book was pretty good.",
+        "user_id": 111
+    },
+    {
+        "_id": 3,
+        "authors": [
+            "Marko Aleksendric",
+            "Arek Borucki",
+            "Leandro Domingues",
+            "Malak Abu Hammad",
+            "Elie Hannouch",
+            "Rajesh Nair",
+            "Rachelle Palmer"
+        ],
+        "catalogues": {
+            "isbn10": "183546047X",
+            "isbn13": "978-1835460474"
+        },
+        "description": "Explore the full potential of MongoDB 7.0 with this comprehensive guide. Mastering MongoDB 7.0 offers powerful techniques for efficient data manipulation, application integration, and security. This intermediate-to-master level book helps individuals utilize the latest version of MongoDB to achieve its full potential.",
+        "docType": "book",
+        "language": "English",
+        "pages": 185,
+        "product_id": 1500,
+        "product_type": "book",
+        "publisher": "MongoDB Press",
+        "relatedTo": 1500,
+        "title": "Mastering MongoDB 7.0"
+    },
+    {
+        "_id": 2,
+        "authors": [
+            "Paul Done"
+        ],
+        "catalogues": {
+            "isbn10": "1835080642",
+            "isbn13": "978-1835080641"
+        },
+        "description": "The official guide to developing optimal aggregation pipelines with MongoDB 7.0",
+        "docType": "book",
+        "language": "English",
+        "pages": 312,
+        "product_id": 500,
+        "product_type": "book",
+        "publisher": "MongoDB Press",
+        "relatedTo": 500,
+        "title": "Practical MongoDB Aggregations"
+    },
+    {
+        "_id": 1,
+        "authors": [
+            "Shannon Bradshaw",
+            "Eoin Brazil",
+            "Christina Chodorow"
+        ],
+        "catalogues": {
+            "isbn10": "1491954469",
+            "isbn13": "978-1491954461"
+        },
+        "description": "MongoDB explained by MongoDB champions",
+        "docType": "book",
+        "language": "English",
+        "pages": 514,
+        "product_id": 2500,
+        "product_type": "book",
+        "publisher": "O'Reilly",
+        "relatedTo": 2500,
+        "title": "MongoDB: The Definitive Guide: Powerful and Scalable Data Storage"
+    }
+]

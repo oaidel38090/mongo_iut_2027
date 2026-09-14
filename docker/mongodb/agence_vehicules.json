@@ -1,0 +1,112 @@
+[
+    {
+        "_id": 1,
+        "marque": "Renault",
+        "type": "Clio",
+        "denomination": "Compacte",
+        "immatriculation": "AA-123-BB",
+        "date_immatriculation": "2018-06-10",
+        "carburant": "Essence",
+        "puissance": 90,
+        "kilometrage": 45000
+    },
+    {
+        "_id": 2,
+        "marque": "Peugeot",
+        "type": "208",
+        "denomination": "Compacte",
+        "immatriculation": "CC-456-DD",
+        "date_immatriculation": "2020-07-15",
+        "carburant": "Diesel",
+        "puissance": 110,
+        "kilometrage": 30000
+    },
+    {
+        "_id": 3,
+        "marque": "Toyota",
+        "type": "Yaris",
+        "denomination": "Hybride",
+        "immatriculation": "EE-789-FF",
+        "date_immatriculation": "2019-08-20",
+        "carburant": "Hybride",
+        "puissance": 100,
+        "kilometrage": 60000
+    },
+    {
+        "_id": 4,
+        "marque": "Volkswagen",
+        "type": "Golf",
+        "denomination": "Berline",
+        "immatriculation": "GG-123-HH",
+        "date_immatriculation": "2017-09-12",
+        "carburant": "Essence",
+        "puissance": 130,
+        "kilometrage": 80000
+    },
+    {
+        "_id": 5,
+        "marque": "BMW",
+        "type": "Serie 3",
+        "denomination": "Berline",
+        "immatriculation": "II-456-JJ",
+        "date_immatriculation": "2021-10-05",
+        "carburant": "Diesel",
+        "puissance": 150,
+        "kilometrage": 20000
+    },
+    {
+        "_id": 6,
+        "marque": "Mercedes",
+        "type": "Classe A",
+        "denomination": "Compacte",
+        "immatriculation": "KK-789-LL",
+        "date_immatriculation": "2018-11-22",
+        "carburant": "Essence",
+        "puissance": 140,
+        "kilometrage": 55000
+    },
+    {
+        "_id": 7,
+        "marque": "Audi",
+        "type": "A3",
+        "denomination": "Compacte",
+        "immatriculation": "MM-123-NN",
+        "date_immatriculation": "2019-12-15",
+        "carburant": "Essence",
+        "puissance": 130,
+        "kilometrage": 70000
+    },
+    {
+        "_id": 8,
+        "marque": "Ford",
+        "type": "Focus",
+        "denomination": "Compacte",
+        "immatriculation": "OO-456-PP",
+        "date_immatriculation": "2016-01-20",
+        "carburant": "Diesel",
+        "puissance": 120,
+        "kilometrage": 90000
+    },
+    {
+        "_id": 9,
+        "marque": "Citro\u00ebn",
+        "type": "C3",
+        "denomination": "Compacte",
+        "immatriculation": "QQ-789-RR",
+        "date_immatriculation": "2020-02-18",
+        "carburant": "Essence",
+        "puissance": 110,
+        "kilometrage": 25000
+    },
+    {
+        "_id": 10,
+        "marque": "Fiat",
+        "type": "500",
+        "denomination": "Compacte",
+        "immatriculation": "SS-123-TT",
+        "date_immatriculation": "2021-03-10",
+        "carburant": "Hybride",
+        "puissance": 70,
+        "kilometrage": 15000
+    }
+]

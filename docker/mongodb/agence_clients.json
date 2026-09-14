@@ -1,0 +1,72 @@
+[
+    {
+        "_id": 1,
+        "nom": "Dupont",
+        "prenom": "Jean",
+        "adresse": "12 rue de Paris, Paris",
+        "telephone": "0612345678"
+    },
+    {
+        "_id": 2,
+        "nom": "Martin",
+        "prenom": "Claire",
+        "adresse": "45 avenue de Lyon, Lyon",
+        "telephone": "0698765432"
+    },
+    {
+        "_id": 3,
+        "nom": "Durand",
+        "prenom": "Paul",
+        "adresse": "7 boulevard Haussmann, Paris",
+        "telephone": "0675432198"
+    },
+    {
+        "_id": 4,
+        "nom": "Bernard",
+        "prenom": "Lucie",
+        "adresse": "23 place de la R\u00e9publique, Marseille",
+        "telephone": "0623415678"
+    },
+    {
+        "_id": 5,
+        "nom": "Moreau",
+        "prenom": "Sophie",
+        "adresse": "89 rue Victor Hugo, Lille",
+        "telephone": "0612987654"
+    },
+    {
+        "_id": 6,
+        "nom": "Petit",
+        "prenom": "Lucas",
+        "adresse": "34 avenue de Nice, Nice",
+        "telephone": "0678912345"
+    },
+    {
+        "_id": 7,
+        "nom": "Lemoine",
+        "prenom": "Emma",
+        "adresse": "56 boulevard Gambetta, Toulouse",
+        "telephone": "0698456789"
+    },
+    {
+        "_id": 8,
+        "nom": "Rousseau",
+        "prenom": "Julien",
+        "adresse": "78 rue Pasteur, Nantes",
+        "telephone": "0643219876"
+    },
+    {
+        "_id": 9,
+        "nom": "Blanc",
+        "prenom": "Alice",
+        "adresse": "90 rue de Rennes, Rennes",
+        "telephone": "0621987654"
+    },
+    {
+        "_id": 10,
+        "nom": "Fontaine",
+        "prenom": "Chlo\u00e9",
+        "adresse": "11 place Mass\u00e9na, Montpellier",
+        "telephone": "0675431289"
+    }
+]

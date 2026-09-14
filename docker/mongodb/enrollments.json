@@ -1,0 +1,1070 @@
+[
+  {
+    "_id": 1000,
+    "userId": 11,
+    "courseId": 117,
+    "date": "2025-10-15"
+  },
+  {
+    "_id": 1001,
+    "userId": 11,
+    "courseId": 113,
+    "date": "2025-10-25"
+  },
+  {
+    "_id": 1002,
+    "userId": 11,
+    "courseId": 107,
+    "date": "2025-07-28"
+  },
+  {
+    "_id": 1003,
+    "userId": 12,
+    "courseId": 118,
+    "date": "2025-10-06"
+  },
+  {
+    "_id": 1004,
+    "userId": 12,
+    "courseId": 108,
+    "date": "2025-09-26"
+  },
+  {
+    "_id": 1005,
+    "userId": 12,
+    "courseId": 100,
+    "date": "2025-11-29"
+  },
+  {
+    "_id": 1006,
+    "userId": 12,
+    "courseId": 105,
+    "date": "2025-12-01"
+  },
+  {
+    "_id": 1007,
+    "userId": 12,
+    "courseId": 113,
+    "date": "2025-12-24"
+  },
+  {
+    "_id": 1008,
+    "userId": 13,
+    "courseId": 108,
+    "date": "2025-10-09"
+  },
+  {
+    "_id": 1009,
+    "userId": 13,
+    "courseId": 104,
+    "date": "2025-12-10"
+  },
+  {
+    "_id": 1010,
+    "userId": 13,
+    "courseId": 106,
+    "date": "2025-08-24"
+  },
+  {
+    "_id": 1011,
+    "userId": 13,
+    "courseId": 110,
+    "date": "2026-01-02"
+  },
+  {
+    "_id": 1012,
+    "userId": 14,
+    "courseId": 102,
+    "date": "2025-10-21"
+  },
+  {
+    "_id": 1013,
+    "userId": 14,
+    "courseId": 112,
+    "date": "2026-01-17"
+  },
+  {
+    "_id": 1014,
+    "userId": 15,
+    "courseId": 111,
+    "date": "2025-08-16"
+  },
+  {
+    "_id": 1015,
+    "userId": 15,
+    "courseId": 119,
+    "date": "2025-11-20"
+  },
+  {
+    "_id": 1016,
+    "userId": 16,
+    "courseId": 101,
+    "date": "2025-11-03"
+  },
+  {
+    "_id": 1017,
+    "userId": 16,
+    "courseId": 114,
+    "date": "2025-07-28"
+  },
+  {
+    "_id": 1018,
+    "userId": 16,
+    "courseId": 117,
+    "date": "2026-01-15"
+  },
+  {
+    "_id": 1019,
+    "userId": 16,
+    "courseId": 103,
+    "date": "2025-10-07"
+  },
+  {
+    "_id": 1020,
+    "userId": 17,
+    "courseId": 102,
+    "date": "2025-11-14"
+  },
+  {
+    "_id": 1021,
+    "userId": 17,
+    "courseId": 117,
+    "date": "2025-11-09"
+  },
+  {
+    "_id": 1022,
+    "userId": 17,
+    "courseId": 109,
+    "date": "2025-11-28"
+  },
+  {
+    "_id": 1023,
+    "userId": 17,
+    "courseId": 111,
+    "date": "2025-07-28"
+  },
+  {
+    "_id": 1024,
+    "userId": 17,
+    "courseId": 106,
+    "date": "2025-08-08"
+  },
+  {
+    "_id": 1025,
+    "userId": 18,
+    "courseId": 101,
+    "date": "2025-11-24"
+  },
+  {
+    "_id": 1026,
+    "userId": 18,
+    "courseId": 107,
+    "date": "2025-10-14"
+  },
+  {
+    "_id": 1027,
+    "userId": 19,
+    "courseId": 102,
+    "date": "2025-08-18"
+  },
+  {
+    "_id": 1028,
+    "userId": 19,
+    "courseId": 107,
+    "date": "2026-01-07"
+  },
+  {
+    "_id": 1029,
+    "userId": 19,
+    "courseId": 103,
+    "date": "2025-10-20"
+  },
+  {
+    "_id": 1030,
+    "userId": 19,
+    "courseId": 112,
+    "date": "2025-08-27"
+  },
+  {
+    "_id": 1031,
+    "userId": 20,
+    "courseId": 114,
+    "date": "2025-08-01"
+  },
+  {
+    "_id": 1032,
+    "userId": 20,
+    "courseId": 111,
+    "date": "2025-09-11"
+  },
+  {
+    "_id": 1033,
+    "userId": 20,
+    "courseId": 105,
+    "date": "2025-10-04"
+  },
+  {
+    "_id": 1034,
+    "userId": 20,
+    "courseId": 118,
+    "date": "2025-09-24"
+  },
+  {
+    "_id": 1035,
+    "userId": 21,
+    "courseId": 106,
+    "date": "2025-09-02"
+  },
+  {
+    "_id": 1036,
+    "userId": 21,
+    "courseId": 108,
+    "date": "2025-10-19"
+  },
+  {
+    "_id": 1037,
+    "userId": 21,
+    "courseId": 102,
+    "date": "2025-09-24"
+  },
+  {
+    "_id": 1038,
+    "userId": 21,
+    "courseId": 105,
+    "date": "2025-09-26"
+  },
+  {
+    "_id": 1039,
+    "userId": 22,
+    "courseId": 105,
+    "date": "2025-12-17"
+  },
+  {
+    "_id": 1040,
+    "userId": 22,
+    "courseId": 114,
+    "date": "2026-01-09"
+  },
+  {
+    "_id": 1041,
+    "userId": 22,
+    "courseId": 112,
+    "date": "2025-10-04"
+  },
+  {
+    "_id": 1042,
+    "userId": 23,
+    "courseId": 117,
+    "date": "2025-09-15"
+  },
+  {
+    "_id": 1043,
+    "userId": 23,
+    "courseId": 107,
+    "date": "2025-12-16"
+  },
+  {
+    "_id": 1044,
+    "userId": 23,
+    "courseId": 110,
+    "date": "2025-12-31"
+  },
+  {
+    "_id": 1045,
+    "userId": 23,
+    "courseId": 101,
+    "date": "2025-10-12"
+  },
+  {
+    "_id": 1046,
+    "userId": 24,
+    "courseId": 101,
+    "date": "2025-09-09"
+  },
+  {
+    "_id": 1047,
+    "userId": 24,
+    "courseId": 110,
+    "date": "2026-01-01"
+  },
+  {
+    "_id": 1048,
+    "userId": 24,
+    "courseId": 112,
+    "date": "2025-08-07"
+  },
+  {
+    "_id": 1049,
+    "userId": 25,
+    "courseId": 102,
+    "date": "2025-10-22"
+  },
+  {
+    "_id": 1050,
+    "userId": 25,
+    "courseId": 106,
+    "date": "2025-07-26"
+  },
+  {
+    "_id": 1051,
+    "userId": 25,
+    "courseId": 110,
+    "date": "2025-12-15"
+  },
+  {
+    "_id": 1052,
+    "userId": 25,
+    "courseId": 118,
+    "date": "2025-11-04"
+  },
+  {
+    "_id": 1053,
+    "userId": 26,
+    "courseId": 112,
+    "date": "2025-08-02"
+  },
+  {
+    "_id": 1054,
+    "userId": 26,
+    "courseId": 114,
+    "date": "2025-09-28"
+  },
+  {
+    "_id": 1055,
+    "userId": 26,
+    "courseId": 104,
+    "date": "2025-09-04"
+  },
+  {
+    "_id": 1056,
+    "userId": 26,
+    "courseId": 108,
+    "date": "2025-11-26"
+  },
+  {
+    "_id": 1057,
+    "userId": 26,
+    "courseId": 117,
+    "date": "2025-08-05"
+  },
+  {
+    "_id": 1058,
+    "userId": 27,
+    "courseId": 117,
+    "date": "2025-12-21"
+  },
+  {
+    "_id": 1059,
+    "userId": 27,
+    "courseId": 119,
+    "date": "2025-11-26"
+  },
+  {
+    "_id": 1060,
+    "userId": 27,
+    "courseId": 108,
+    "date": "2025-07-30"
+  },
+  {
+    "_id": 1061,
+    "userId": 28,
+    "courseId": 118,
+    "date": "2025-12-16"
+  },
+  {
+    "_id": 1062,
+    "userId": 28,
+    "courseId": 112,
+    "date": "2025-07-29"
+  },
+  {
+    "_id": 1063,
+    "userId": 28,
+    "courseId": 111,
+    "date": "2025-09-09"
+  },
+  {
+    "_id": 1064,
+    "userId": 28,
+    "courseId": 107,
+    "date": "2025-08-30"
+  },
+  {
+    "_id": 1065,
+    "userId": 28,
+    "courseId": 104,
+    "date": "2026-01-01"
+  },
+  {
+    "_id": 1066,
+    "userId": 29,
+    "courseId": 102,
+    "date": "2025-07-26"
+  },
+  {
+    "_id": 1067,
+    "userId": 29,
+    "courseId": 101,
+    "date": "2025-11-20"
+  },
+  {
+    "_id": 1068,
+    "userId": 29,
+    "courseId": 103,
+    "date": "2025-08-21"
+  },
+  {
+    "_id": 1069,
+    "userId": 29,
+    "courseId": 104,
+    "date": "2025-09-07"
+  },
+  {
+    "_id": 1070,
+    "userId": 29,
+    "courseId": 105,
+    "date": "2025-08-16"
+  },
+  {
+    "_id": 1071,
+    "userId": 30,
+    "courseId": 119,
+    "date": "2025-10-22"
+  },
+  {
+    "_id": 1072,
+    "userId": 30,
+    "courseId": 102,
+    "date": "2025-11-29"
+  },
+  {
+    "_id": 1073,
+    "userId": 30,
+    "courseId": 112,
+    "date": "2025-08-14"
+  },
+  {
+    "_id": 1074,
+    "userId": 30,
+    "courseId": 117,
+    "date": "2025-11-09"
+  },
+  {
+    "_id": 1075,
+    "userId": 30,
+    "courseId": 114,
+    "date": "2025-09-03"
+  },
+  {
+    "_id": 1076,
+    "userId": 31,
+    "courseId": 117,
+    "date": "2025-10-21"
+  },
+  {
+    "_id": 1077,
+    "userId": 31,
+    "courseId": 100,
+    "date": "2025-12-05"
+  },
+  {
+    "_id": 1078,
+    "userId": 31,
+    "courseId": 103,
+    "date": "2025-09-10"
+  },
+  {
+    "_id": 1079,
+    "userId": 31,
+    "courseId": 108,
+    "date": "2025-12-18"
+  },
+  {
+    "_id": 1080,
+    "userId": 32,
+    "courseId": 103,
+    "date": "2025-10-02"
+  },
+  {
+    "_id": 1081,
+    "userId": 32,
+    "courseId": 109,
+    "date": "2025-08-24"
+  },
+  {
+    "_id": 1082,
+    "userId": 32,
+    "courseId": 113,
+    "date": "2025-11-17"
+  },
+  {
+    "_id": 1083,
+    "userId": 32,
+    "courseId": 105,
+    "date": "2025-11-17"
+  },
+  {
+    "_id": 1084,
+    "userId": 33,
+    "courseId": 100,
+    "date": "2025-12-15"
+  },
+  {
+    "_id": 1085,
+    "userId": 33,
+    "courseId": 108,
+    "date": "2025-12-09"
+  },
+  {
+    "_id": 1086,
+    "userId": 33,
+    "courseId": 116,
+    "date": "2025-08-14"
+  },
+  {
+    "_id": 1087,
+    "userId": 33,
+    "courseId": 105,
+    "date": "2025-12-21"
+  },
+  {
+    "_id": 1088,
+    "userId": 33,
+    "courseId": 103,
+    "date": "2025-12-29"
+  },
+  {
+    "_id": 1089,
+    "userId": 34,
+    "courseId": 116,
+    "date": "2025-08-23"
+  },
+  {
+    "_id": 1090,
+    "userId": 34,
+    "courseId": 106,
+    "date": "2025-09-21"
+  },
+  {
+    "_id": 1091,
+    "userId": 34,
+    "courseId": 104,
+    "date": "2025-08-12"
+  },
+  {
+    "_id": 1092,
+    "userId": 34,
+    "courseId": 111,
+    "date": "2025-11-12"
+  },
+  {
+    "_id": 1093,
+    "userId": 35,
+    "courseId": 117,
+    "date": "2025-07-27"
+  },
+  {
+    "_id": 1094,
+    "userId": 35,
+    "courseId": 116,
+    "date": "2026-01-19"
+  },
+  {
+    "_id": 1095,
+    "userId": 35,
+    "courseId": 100,
+    "date": "2025-09-21"
+  },
+  {
+    "_id": 1096,
+    "userId": 36,
+    "courseId": 115,
+    "date": "2025-11-11"
+  },
+  {
+    "_id": 1097,
+    "userId": 36,
+    "courseId": 100,
+    "date": "2025-12-01"
+  },
+  {
+    "_id": 1098,
+    "userId": 36,
+    "courseId": 103,
+    "date": "2026-01-15"
+  },
+  {
+    "_id": 1099,
+    "userId": 36,
+    "courseId": 111,
+    "date": "2025-10-03"
+  },
+  {
+    "_id": 1100,
+    "userId": 37,
+    "courseId": 107,
+    "date": "2025-10-08"
+  },
+  {
+    "_id": 1101,
+    "userId": 37,
+    "courseId": 101,
+    "date": "2026-01-21"
+  },
+  {
+    "_id": 1102,
+    "userId": 37,
+    "courseId": 119,
+    "date": "2025-12-08"
+  },
+  {
+    "_id": 1103,
+    "userId": 37,
+    "courseId": 102,
+    "date": "2025-08-30"
+  },
+  {
+    "_id": 1104,
+    "userId": 38,
+    "courseId": 115,
+    "date": "2025-08-06"
+  },
+  {
+    "_id": 1105,
+    "userId": 38,
+    "courseId": 102,
+    "date": "2025-11-14"
+  },
+  {
+    "_id": 1106,
+    "userId": 39,
+    "courseId": 104,
+    "date": "2025-12-04"
+  },
+  {
+    "_id": 1107,
+    "userId": 39,
+    "courseId": 115,
+    "date": "2025-12-31"
+  },
+  {
+    "_id": 1108,
+    "userId": 39,
+    "courseId": 117,
+    "date": "2025-11-21"
+  },
+  {
+    "_id": 1109,
+    "userId": 40,
+    "courseId": 108,
+    "date": "2025-09-08"
+  },
+  {
+    "_id": 1110,
+    "userId": 40,
+    "courseId": 116,
+    "date": "2025-08-11"
+  },
+  {
+    "_id": 1111,
+    "userId": 40,
+    "courseId": 113,
+    "date": "2025-12-05"
+  },
+  {
+    "_id": 1112,
+    "userId": 41,
+    "courseId": 117,
+    "date": "2025-12-20"
+  },
+  {
+    "_id": 1113,
+    "userId": 41,
+    "courseId": 106,
+    "date": "2025-09-19"
+  },
+  {
+    "_id": 1114,
+    "userId": 41,
+    "courseId": 109,
+    "date": "2026-01-04"
+  },
+  {
+    "_id": 1115,
+    "userId": 42,
+    "courseId": 111,
+    "date": "2025-12-02"
+  },
+  {
+    "_id": 1116,
+    "userId": 42,
+    "courseId": 114,
+    "date": "2025-11-16"
+  },
+  {
+    "_id": 1117,
+    "userId": 42,
+    "courseId": 116,
+    "date": "2025-12-26"
+  },
+  {
+    "_id": 1118,
+    "userId": 42,
+    "courseId": 118,
+    "date": "2025-08-15"
+  },
+  {
+    "_id": 1119,
+    "userId": 42,
+    "courseId": 103,
+    "date": "2025-12-24"
+  },
+  {
+    "_id": 1120,
+    "userId": 43,
+    "courseId": 107,
+    "date": "2025-11-09"
+  },
+  {
+    "_id": 1121,
+    "userId": 43,
+    "courseId": 102,
+    "date": "2025-12-21"
+  },
+  {
+    "_id": 1122,
+    "userId": 43,
+    "courseId": 110,
+    "date": "2025-07-30"
+  },
+  {
+    "_id": 1123,
+    "userId": 44,
+    "courseId": 118,
+    "date": "2025-09-28"
+  },
+  {
+    "_id": 1124,
+    "userId": 44,
+    "courseId": 117,
+    "date": "2025-11-03"
+  },
+  {
+    "_id": 1125,
+    "userId": 45,
+    "courseId": 118,
+    "date": "2025-10-14"
+  },
+  {
+    "_id": 1126,
+    "userId": 45,
+    "courseId": 107,
+    "date": "2025-11-28"
+  },
+  {
+    "_id": 1127,
+    "userId": 45,
+    "courseId": 100,
+    "date": "2025-10-02"
+  },
+  {
+    "_id": 1128,
+    "userId": 46,
+    "courseId": 101,
+    "date": "2025-08-05"
+  },
+  {
+    "_id": 1129,
+    "userId": 46,
+    "courseId": 107,
+    "date": "2025-10-29"
+  },
+  {
+    "_id": 1130,
+    "userId": 47,
+    "courseId": 101,
+    "date": "2025-11-25"
+  },
+  {
+    "_id": 1131,
+    "userId": 47,
+    "courseId": 110,
+    "date": "2025-09-27"
+  },
+  {
+    "_id": 1132,
+    "userId": 48,
+    "courseId": 116,
+    "date": "2025-07-25"
+  },
+  {
+    "_id": 1133,
+    "userId": 48,
+    "courseId": 107,
+    "date": "2026-01-03"
+  },
+  {
+    "_id": 1134,
+    "userId": 49,
+    "courseId": 115,
+    "date": "2025-10-12"
+  },
+  {
+    "_id": 1135,
+    "userId": 49,
+    "courseId": 106,
+    "date": "2025-12-29"
+  },
+  {
+    "_id": 1136,
+    "userId": 49,
+    "courseId": 117,
+    "date": "2025-10-26"
+  },
+  {
+    "_id": 1137,
+    "userId": 49,
+    "courseId": 104,
+    "date": "2025-08-12"
+  },
+  {
+    "_id": 1138,
+    "userId": 50,
+    "courseId": 107,
+    "date": "2025-10-15"
+  },
+  {
+    "_id": 1139,
+    "userId": 50,
+    "courseId": 115,
+    "date": "2025-10-01"
+  },
+  {
+    "_id": 1140,
+    "userId": 50,
+    "courseId": 113,
+    "date": "2025-11-23"
+  },
+  {
+    "_id": 1141,
+    "userId": 50,
+    "courseId": 106,
+    "date": "2026-01-12"
+  },
+  {
+    "_id": 1142,
+    "userId": 50,
+    "courseId": 103,
+    "date": "2025-12-30"
+  },
+  {
+    "_id": 1143,
+    "userId": 51,
+    "courseId": 113,
+    "date": "2025-10-20"
+  },
+  {
+    "_id": 1144,
+    "userId": 51,
+    "courseId": 111,
+    "date": "2025-12-07"
+  },
+  {
+    "_id": 1145,
+    "userId": 52,
+    "courseId": 113,
+    "date": "2025-08-21"
+  },
+  {
+    "_id": 1146,
+    "userId": 52,
+    "courseId": 114,
+    "date": "2025-10-15"
+  },
+  {
+    "_id": 1147,
+    "userId": 52,
+    "courseId": 101,
+    "date": "2025-08-26"
+  },
+  {
+    "_id": 1148,
+    "userId": 52,
+    "courseId": 103,
+    "date": "2025-12-12"
+  },
+  {
+    "_id": 1149,
+    "userId": 52,
+    "courseId": 117,
+    "date": "2025-11-01"
+  },
+  {
+    "_id": 1150,
+    "userId": 53,
+    "courseId": 110,
+    "date": "2025-11-26"
+  },
+  {
+    "_id": 1151,
+    "userId": 53,
+    "courseId": 103,
+    "date": "2025-09-13"
+  },
+  {
+    "_id": 1152,
+    "userId": 53,
+    "courseId": 107,
+    "date": "2025-11-19"
+  },
+  {
+    "_id": 1153,
+    "userId": 53,
+    "courseId": 106,
+    "date": "2025-12-26"
+  },
+  {
+    "_id": 1154,
+    "userId": 53,
+    "courseId": 116,
+    "date": "2026-01-17"
+  },
+  {
+    "_id": 1155,
+    "userId": 54,
+    "courseId": 104,
+    "date": "2025-11-04"
+  },
+  {
+    "_id": 1156,
+    "userId": 54,
+    "courseId": 113,
+    "date": "2025-12-20"
+  },
+  {
+    "_id": 1157,
+    "userId": 54,
+    "courseId": 105,
+    "date": "2025-10-24"
+  },
+  {
+    "_id": 1158,
+    "userId": 54,
+    "courseId": 108,
+    "date": "2025-10-21"
+  },
+  {
+    "_id": 1159,
+    "userId": 54,
+    "courseId": 114,
+    "date": "2025-10-15"
+  },
+  {
+    "_id": 1160,
+    "userId": 55,
+    "courseId": 102,
+    "date": "2025-12-30"
+  },
+  {
+    "_id": 1161,
+    "userId": 55,
+    "courseId": 114,
+    "date": "2025-12-11"
+  },
+  {
+    "_id": 1162,
+    "userId": 55,
+    "courseId": 117,
+    "date": "2025-11-15"
+  },
+  {
+    "_id": 1163,
+    "userId": 56,
+    "courseId": 101,
+    "date": "2025-09-13"
+  },
+  {
+    "_id": 1164,
+    "userId": 56,
+    "courseId": 117,
+    "date": "2025-09-23"
+  },
+  {
+    "_id": 1165,
+    "userId": 57,
+    "courseId": 102,
+    "date": "2026-01-04"
+  },
+  {
+    "_id": 1166,
+    "userId": 57,
+    "courseId": 107,
+    "date": "2025-09-08"
+  },
+  {
+    "_id": 1167,
+    "userId": 58,
+    "courseId": 113,
+    "date": "2025-12-31"
+  },
+  {
+    "_id": 1168,
+    "userId": 58,
+    "courseId": 115,
+    "date": "2026-01-20"
+  },
+  {
+    "_id": 1169,
+    "userId": 58,
+    "courseId": 118,
+    "date": "2025-08-08"
+  },
+  {
+    "_id": 1170,
+    "userId": 59,
+    "courseId": 112,
+    "date": "2025-09-15"
+  },
+  {
+    "_id": 1171,
+    "userId": 59,
+    "courseId": 101,
+    "date": "2026-01-10"
+  },
+  {
+    "_id": 1172,
+    "userId": 59,
+    "courseId": 105,
+    "date": "2025-10-18"
+  },
+  {
+    "_id": 1173,
+    "userId": 60,
+    "courseId": 100,
+    "date": "2025-09-08"
+  },
+  {
+    "_id": 1174,
+    "userId": 60,
+    "courseId": 112,
+    "date": "2025-12-15"
+  },
+  {
+    "_id": 1175,
+    "userId": 60,
+    "courseId": 108,
+    "date": "2025-10-21"
+  },
+  {
+    "_id": 1176,
+    "userId": 60,
+    "courseId": 114,
+    "date": "2025-11-10"
+  },
+  {
+    "_id": 1177,
+    "userId": 60,
+    "courseId": 109,
+    "date": "2025-11-18"
+  }
+]

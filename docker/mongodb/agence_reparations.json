@@ -1,0 +1,72 @@
+[
+    {
+        "_id": 1,
+        "date": "2023-02-01",
+        "nature": "Freins",
+        "kilometrage": 41000,
+        "vehicule_id": 1
+    },
+    {
+        "_id": 2,
+        "date": "2023-03-05",
+        "nature": "Changement des pneus",
+        "kilometrage": 29000,
+        "vehicule_id": 2
+    },
+    {
+        "_id": 3,
+        "date": "2023-04-15",
+        "nature": "Amortisseurs",
+        "kilometrage": 56000,
+        "vehicule_id": 3
+    },
+    {
+        "_id": 4,
+        "date": "2023-05-20",
+        "nature": "\u00c9chappement",
+        "kilometrage": 76000,
+        "vehicule_id": 4
+    },
+    {
+        "_id": 5,
+        "date": "2023-06-25",
+        "nature": "Freins",
+        "kilometrage": 19000,
+        "vehicule_id": 5
+    },
+    {
+        "_id": 6,
+        "date": "2023-07-30",
+        "nature": "Changement des pneus",
+        "kilometrage": 51000,
+        "vehicule_id": 6
+    },
+    {
+        "_id": 7,
+        "date": "2023-08-10",
+        "nature": "Amortisseurs",
+        "kilometrage": 66000,
+        "vehicule_id": 7
+    },
+    {
+        "_id": 8,
+        "date": "2023-09-20",
+        "nature": "\u00c9chappement",
+        "kilometrage": 86000,
+        "vehicule_id": 8
+    },
+    {
+        "_id": 9,
+        "date": "2023-10-05",
+        "nature": "Freins",
+        "kilometrage": 21000,
+        "vehicule_id": 9
+    },
+    {
+        "_id": 10,
+        "date": "2023-11-15",
+        "nature": "Changement des pneus",
+        "kilometrage": 11000,
+        "vehicule_id": 10
+    }
+]
