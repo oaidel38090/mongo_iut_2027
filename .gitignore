@@ -6,7 +6,7 @@
 **/.cache
 **/.DS_Store
 */.DS_Store
-**/*correction.ipynb
+**/chap4/*correction.ipynb
 notes/*
 MES_TPS/*
 !.gitkeep

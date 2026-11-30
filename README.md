@@ -8,8 +8,6 @@
 * Mise en place d’une solution de haute disponibilité : Compréhension du théorème CAP et application des concepts de réplicas, sharding et gestion de clusters pour assurer la haute disponibilité dans MongoDB.
 
 
-
-
 # Préparer son environnement de Travail
 
 Les travaux pratiques du module s'appuieront sur un environnement conteneurisé.
